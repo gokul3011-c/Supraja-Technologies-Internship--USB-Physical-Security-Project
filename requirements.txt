@@ -1,0 +1,20 @@
+# USB Physical Security - Python Dependencies
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Standard library modules used:
+# - tkinter (GUI framework)
+# - subprocess (system command execution)
+# - os (operating system interface)
+# - webbrowser (web browser control)
+# - getpass (secure password input)
+# - datetime (date and time handling)
+# - winreg (Windows registry access)
+# - ctypes (Windows API access)
+# - sys (system-specific parameters)
+
+# For converting to executable (optional):
+# pyinstaller>=5.0.0
+
+# Note: All core functionality works with Python 3.7+ standard library
+# No pip install required for basic operation
